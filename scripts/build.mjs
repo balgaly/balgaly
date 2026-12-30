@@ -90,6 +90,7 @@ function banner(c) {
 
 // ---------- project cards ----------
 const CARDS = [
+  { id: 'knesset', name: 'knesset.live', stage: 'live since Nov 2026', tone: 'green', summary: "Israel's parliament as a live dashboard, in Hebrew, from official data only. Its law book is a git repository where every bill is a pull request.", fact: '1,088 laws as files, votes as status checks' },
   { id: 'bobo', name: 'bobo', stage: 'launching', tone: 'amber', summary: 'Your bots can talk. You decide what they say. A self-hosted hub for anyone running two or more AI agents.', fact: "anything your rules don't list is blocked" },
   { id: 'lobby', name: 'lobby', stage: 'pilot since 19 Dec 2026', tone: 'amber', summary: 'A WhatsApp bot for apartment buildings. Residents report a problem. It reaches the building committee and whoever fixes things.', fact: 'one bot number, private messages only' },
   { id: 'kesher', name: 'kesher', stage: 'built, not yet run', tone: 'mute', summary: 'A shared WhatsApp inbox for small Israeli teams. The business keeps working on WhatsApp the way it already does.', fact: 'a message goes out only when a person presses send' },
