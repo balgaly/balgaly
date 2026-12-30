@@ -5,15 +5,18 @@
 ## Running now
 
 <p>
+<a href="https://knesset.live"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-knesset-dark.svg"><img src="assets/card-knesset-light.svg" alt="knesset.live, live. Israel's parliament as a live dashboard, with a law book kept in git." width="49%"></picture></a>
 <a href="https://github.com/bobohq/bobo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bobo-dark.svg"><img src="assets/card-bobo-light.svg" alt="bobo, launching. A self-hosted hub where your bots talk under rules you write." width="49%"></picture></a>
+</p>
+<p>
 <a href="https://me.balgaly.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lobby-dark.svg"><img src="assets/card-lobby-light.svg" alt="lobby, in pilot. A WhatsApp bot for apartment buildings." width="49%"></picture></a>
-</p>
-<p>
 <a href="https://kesher.team"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kesher-dark.svg"><img src="assets/card-kesher-light.svg" alt="kesher, built. A shared WhatsApp inbox for small Israeli teams." width="49%"></picture></a>
-<a href="https://musebeivrit.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-muse-dark.svg"><img src="assets/card-muse-light.svg" alt="Muse in Hebrew, live. Teaches non-technical Israelis to work with an AI assistant." width="49%"></picture></a>
 </p>
 <p>
+<a href="https://musebeivrit.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-muse-dark.svg"><img src="assets/card-muse-light.svg" alt="Muse in Hebrew, live. Teaches non-technical Israelis to work with an AI assistant." width="49%"></picture></a>
 <a href="https://me.balgaly.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-group-bots-dark.svg"><img src="assets/card-group-bots-light.svg" alt="the group bots, live. A rude fact-checker in a WhatsApp group of friends." width="49%"></picture></a>
+</p>
+<p>
 <a href="https://me.balgaly.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-site-dark.svg"><img src="assets/card-site-light.svg" alt="me.balgaly.com, live. A personal site that updates itself." width="49%"></picture></a>
 </p>
 
