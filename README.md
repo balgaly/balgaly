@@ -1,36 +1,35 @@
-# Snir Balgaly
+<a href="https://me.balgaly.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="I am a strange loop. Snir Balgaly. AI builder and maintainer. By day, DevOps at Palo Alto Networks. On my way to become obsolete." width="100%"></picture></a>
 
-I build tools that make agent work inspectable. I like making myself obsolete.
+[me.balgaly.com](https://me.balgaly.com) and [words.balgaly.com](https://words.balgaly.com)
 
-[me.balgaly.com](https://me.balgaly.com) · [words](https://words.balgaly.com)
+## Running now
 
-## Hall of fame
+<p>
+<a href="https://github.com/bobohq/bobo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bobo-dark.svg"><img src="assets/card-bobo-light.svg" alt="bobo, launching. A self-hosted hub where your bots talk under rules you write." width="49%"></picture></a>
+<a href="https://me.balgaly.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lobby-dark.svg"><img src="assets/card-lobby-light.svg" alt="lobby, in pilot. A WhatsApp bot for apartment buildings." width="49%"></picture></a>
+</p>
+<p>
+<a href="https://kesher.team"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kesher-dark.svg"><img src="assets/card-kesher-light.svg" alt="kesher, built. A shared WhatsApp inbox for small Israeli teams." width="49%"></picture></a>
+<a href="https://musebeivrit.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-muse-dark.svg"><img src="assets/card-muse-light.svg" alt="Muse in Hebrew, live. Teaches non-technical Israelis to work with an AI assistant." width="49%"></picture></a>
+</p>
+<p>
+<a href="https://me.balgaly.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-group-bots-dark.svg"><img src="assets/card-group-bots-light.svg" alt="the group bots, live. A rude fact-checker in a WhatsApp group of friends." width="49%"></picture></a>
+<a href="https://me.balgaly.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-site-dark.svg"><img src="assets/card-site-light.svg" alt="me.balgaly.com, live. A personal site that updates itself." width="49%"></picture></a>
+</p>
 
-Open source landed in other people's repos. Merged only.
+How each one runs, and what it did today: [me.balgaly.com](https://me.balgaly.com)
 
-![Hall of fame](assets/hof.svg)
+## Merged into other people's repos
 
-[st2#6375](https://github.com/StackStorm/st2/pull/6375) · [python-sdk#593](https://github.com/open-feature/python-sdk/pull/593) · [dqx#1115](https://github.com/databrickslabs/dqx/pull/1115) · [pgmpy#3303](https://github.com/pgmpy/pgmpy/pull/3303) · [charm-in-the-wild#94](https://github.com/charm-and-friends/charm-in-the-wild/pull/94) · [pixel-agents#221](https://github.com/pixel-agents-hq/pixel-agents/pull/221) · [mcps#2](https://github.com/skills-il/mcps/pull/2)
+<img src="assets/merged.svg" alt="Seven pull requests merged into other people's repositories" width="100%">
 
-![Merged](assets/stats-c.svg)
+[st2#6375](https://github.com/StackStorm/st2/pull/6375), [charm-in-the-wild#94](https://github.com/charm-and-friends/charm-in-the-wild/pull/94), [python-sdk#593](https://github.com/open-feature/python-sdk/pull/593), [dqx#1115](https://github.com/databrickslabs/dqx/pull/1115), [mcps#2](https://github.com/skills-il/mcps/pull/2), [pixel-agents#221](https://github.com/pixel-agents-hq/pixel-agents/pull/221), [pgmpy#3303](https://github.com/pgmpy/pgmpy/pull/3303)
 
-![The year](assets/heatmap.svg)
+## Earlier tools
 
-## Tools I ship
+- [skit](https://github.com/balgaly/skit): A package manager for agent skills.
+- [brif](https://github.com/balgaly/brif): A statusline and dashboard for coding-agent sessions.
+- [workwright](https://github.com/balgaly/workwright): Playwright for terminals. Watch the agent use the terminal.
+- [50-first-sessions](https://github.com/balgaly/50-first-sessions): A catch-up brief for any git repo, for agents that wake up with no memory.
 
-- [skit](https://github.com/balgaly/skit) — package manager for agent skills
-- [brif](https://github.com/balgaly/brif) — Claude Code statusline
-- [workwright](https://github.com/balgaly/workwright) — Playwright for terminals
-- [fifty](https://github.com/balgaly/50-first-sessions) — git catch-up briefs
-
-## Recently
-
-Public GitHub landings only.
-
-- **31 Aug** — merged [tap#1](https://github.com/balgaly/homebrew-tap/pull/1), [registry#2](https://github.com/balgaly/skit-registry/pull/2), [skit#7](https://github.com/balgaly/skit/pull/7) — ship
-- **30 Aug** — [skit v1.2.1](https://github.com/balgaly/skit/releases/tag/v1.2.1) — release
-- **30 Aug** — [brif v1.2.0](https://github.com/balgaly/brif/releases/tag/v1.2.0) — release
-- **17 Jul** — merged [StackStorm/st2#6375](https://github.com/StackStorm/st2/pull/6375) — oss
-- **27 Jun** — merged [charm-in-the-wild#94](https://github.com/charm-and-friends/charm-in-the-wild/pull/94) — oss
-
-Snapshot 4 Sep 2026, Jerusalem. No WakaTime, no view counter, no trophies.
+<sub><code>// co-authored-by: me.</code></sub>
